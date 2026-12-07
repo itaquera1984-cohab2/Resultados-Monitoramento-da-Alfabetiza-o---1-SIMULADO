@@ -1,0 +1,6 @@
+# Arquivos de apoio que não fazem parte do site publicado.
+# app.py/requirements.txt são um esboço Python sem uso; sem esta regra a Vercel poderia tentar publicá-los como app Flask.
+app.py
+requirements.txt
+output/
+tmp/

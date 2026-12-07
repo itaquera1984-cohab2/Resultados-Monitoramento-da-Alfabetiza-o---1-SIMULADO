@@ -45,9 +45,11 @@ def classify(mode: str, palavras: int, pseudopalavras: int, texto: int) -> str:
         return "N2"
     if normalized_mode == "silabou":
         return "N3"
-    if palavras >= 50 and pseudopalavras >= 30 and texto >= 60:
+    # Nota de desempate da metodologia (decisão da SME de 07/12/2026):
+    # a Leitura de Texto Curto prevalece na definição entre N4, LI e LF.
+    if texto >= 60:
         return "LF"
-    if palavras <= 10 and pseudopalavras <= 10 and texto <= 10:
+    if texto <= 10:
         return "N4"
     return "LI"
 

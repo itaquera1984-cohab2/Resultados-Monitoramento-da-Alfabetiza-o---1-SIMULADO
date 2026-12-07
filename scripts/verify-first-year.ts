@@ -14,14 +14,19 @@ import {
 import { classifyReadingSimulado } from '../src/constants.ts';
 import { SIMULADO1_SCHOOLS_RAW } from '../src/data_simulado1.ts';
 
+// Hashes da base do 2º ano após a correção de dez/2026 (regra do texto + base posterior
+// + Abdias B/C dos PDFs). Se a base do 2º ano for alterada de propósito, rode
+// `npm run build:simulado1-2ano` e `npm run verify:second-year` e atualize estes hashes.
 const protectedSecondYearFiles: Record<string, string> = {
-  'src/constants.ts': '330e81263772bb0d24086a4ece4f4f3de8d069c3700c5aa69525430c2081e2e4',
-  'src/data_simulado1.ts': 'b7110b2b45e9a0dfe1c4fb0ef81948b441750bb72dbdb75c425fc76aec67dc68',
-  'src/dadosTurmasCaed.ts': '8dc70736334ea888104481b4b6b87b41ed6846904ac0634568d1235207f6107c',
+  'src/constants.ts': '8472df389b50c5acb5ed30062a18f5b2cf314c58e24917cced074b1be42c0ee5',
+  'src/data_simulado1.ts': 'a462430237bd3c325a7971b58e8268ffe2fa82f00352870a2db94574d395e1f5',
+  'src/data_simulado2ano_complemento.ts': '2e0b0d0127410d57e4f0699caaee01dc899454af4fd89b6056896282be69f175',
+  'src/dadosTurmasCaed.ts': '4fb6f89b1b7338ed5423b948aaf9442d4ad353236ecaccc1ff2b579b05210ab1',
 };
 
 for (const [path, expectedHash] of Object.entries(protectedSecondYearFiles)) {
-  const actualHash = createHash('sha256').update(readFileSync(path)).digest('hex');
+  // Quebras de linha normalizadas (LF): o Git pode gravar CRLF no Windows sem mudar o conteúdo.
+  const actualHash = createHash('sha256').update(readFileSync(path, 'utf8').split(String.fromCharCode(13)).join('')).digest('hex');
   assert.equal(actualHash, expectedHash, `A base protegida do 2º ano foi alterada: ${path}`);
 }
 
@@ -37,7 +42,11 @@ assert.equal(abdiasSecondA.n3Count, 2);
 assert.equal(abdiasSecondA.inicianteCount, 8);
 assert.equal(abdiasSecondA.fluenteCount, 4);
 assert.equal(abdiasSecondA.ifl, '6.64');
-assert.equal(abdias.iflGeralFormatted, '5.65');
+assert.equal(abdias.classes[1].prev, 18);
+assert.equal(abdias.classes[1].avaliados, 15);
+assert.equal(abdias.classes[2].prev, 19);
+assert.equal(abdias.classes[2].avaliados, 17);
+assert.equal(abdias.iflGeralFormatted, '5.83');
 
 assert.equal(FIRST_YEAR_IMPORT_SUMMARY.sourcePdfCount, 100);
 assert.equal(FIRST_YEAR_IMPORT_SUMMARY.classCount, 100);

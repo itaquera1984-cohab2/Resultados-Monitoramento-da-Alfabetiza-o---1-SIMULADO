@@ -1,5 +1,6 @@
 import { RAW_CLASSES_PINDA } from "./data_pinda";
 import { RAW_CLASSES_ATIBAIA } from "./data_atibaia";
+import { SECOND_YEAR_SIMULADO1_SUPPLEMENT } from "./data_simulado2ano_complemento";
 
 export const COLORS = {
   fluente: "#064e3b",       // Verde Escuro
@@ -195,19 +196,17 @@ export interface SimuladoReadingDetails {
  *  - Se marcado como "Silabou" ➔ [NÍVEL 3]
  *
  * B. PONTUAÇÃO QUANTITATIVA (QUANDO MARCADO COMO "LEU"):
- *  - LEITOR FLUENTE (LF): Exige cumulativamente:
- *      * Palavras: >= 50
- *      * Palavras Desconhecidas (Pseudopalavras): >= 30
- *      * Texto: >= 60
- *  - LEITOR INICIANTE (LI):
- *      * Palavras: entre 11 e 49
- *      * Palavras Desconhecidas: entre 11 e 29
- *      * Texto: entre 11 e 59
- *      (Ou estudantes com pontuação mista que não atingiram todos os 3 requisitos de Fluente).
- *  - NÍVEL 4 (PRÉ-LEITOR):
- *      * Palavras: até 10
- *      * Palavras Desconhecidas: até 10
- *      * Texto: até 10
+ *  - Faixas de referência da metodologia:
+ *      * LEITOR FLUENTE (LF): palavras >= 50, pseudopalavras >= 30, texto >= 60
+ *      * LEITOR INICIANTE (LI): palavras 11–49, pseudopalavras 11–29, texto 11–59
+ *      * NÍVEL 4 (PRÉ-LEITOR): até 10 nas três etapas
+ *  - Nota de desempate da metodologia (decisão da SME de 07/12/2026): quando as
+ *    etapas divergem, prevalece a Leitura de Texto Curto. Como as faixas do texto
+ *    coincidem com as do perfil quando as três etapas concordam, a classificação
+ *    final é dada pelo texto:
+ *      * texto >= 60 ➔ LF
+ *      * texto <= 10 ➔ N4
+ *      * demais ➔ LI
  */
 export function classifyReadingSimulado(details?: SimuladoReadingDetails): string {
   if (!details) return "NÃO AVALIADO";
@@ -235,17 +234,13 @@ export function classifyReadingSimulado(details?: SimuladoReadingDetails): strin
   }
 
   // B. PONTUAÇÃO QUANTITATIVA (QUANDO MARCADO COMO "LEU" OU COM VALORES NUMÉRICOS)
-  // LEITOR FLUENTE: Exige cumulativamente palavras >= 50, pseudopalavras >= 30, texto >= 60
-  if (palavras >= 50 && pseudopalavras >= 30 && texto >= 60) {
+  // A Leitura de Texto Curto prevalece (nota de desempate da metodologia).
+  if (texto >= 60) {
     return "LF";
   }
-
-  // NÍVEL 4 (PRÉ-LEITOR): palavras <= 10, pseudopalavras <= 10, texto <= 10
-  if (palavras <= 10 && pseudopalavras <= 10 && texto <= 10) {
+  if (texto <= 10) {
     return "N4";
   }
-
-  // LEITOR INICIANTE: entre 11 e 49 / 11 e 29 / 11 e 59 ou pontuação mista
   return "LI";
 }
 
@@ -25932,13 +25927,30 @@ const CHUNK_5: StudentEvolutionRecord[] = [
   }
 ];
 
+/**
+ * Base única do 1º Simulado do 2º ano (aluno a aluno).
+ * - O nível do Simulado 1 é sempre recalculado pela regra oficial a partir das contagens
+ *   registradas (s1Details); "NÃO AVALIADO" é preservado.
+ * - Simulado 2 e Saída Prevista ficam vazios ("") até existir resultado real: os valores
+ *   anteriores eram de exemplo e não correspondiam a nenhuma aplicação.
+ * As tabelas por turma/escola (data_simulado1.ts) são geradas a partir desta base por
+ * scripts/build-simulado1-2ano.ts e conferidas por scripts/verify-second-year.ts.
+ */
 export const MOCK_STUDENTS_EVOLUTION: StudentEvolutionRecord[] = [
   ...CHUNK_1,
   ...CHUNK_2,
   ...CHUNK_3,
   ...CHUNK_4,
-  ...CHUNK_5
-];
+  ...CHUNK_5,
+  ...SECOND_YEAR_SIMULADO1_SUPPLEMENT
+].map((student) => ({
+  ...student,
+  s1: student.s1 !== "NÃO AVALIADO" && student.s1Details
+    ? classifyReadingSimulado(student.s1Details)
+    : student.s1,
+  s2: "",
+  saida: ""
+}));
 
 export const MUNICIPALITY_CONFIG = {
   "Pindamonhangaba": {

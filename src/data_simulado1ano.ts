@@ -31,9 +31,9 @@ export const FIRST_YEAR_IMPORT_SUMMARY = {
     "N1": 203,
     "N2": 201,
     "N3": 408,
-    "N4": 109,
-    "LI": 718,
-    "LF": 46
+    "N4": 203,
+    "LI": 546,
+    "LF": 124
   },
   "modes": {
     "Não leu": 209,
@@ -812,7 +812,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MIGUEL AUGUSTO SANTOS DA MOTA",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -876,7 +876,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ALICE QUADROS GONÇALVES BARBOSA DE OLIVEIRA",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -908,7 +908,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "VICTOR LUCAS DA SILVA OLIVEIRA",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -940,7 +940,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANDERSON ENZO RODRIGUES DA SILVA",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -988,7 +988,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ALEXIA VITORIA FIGUEIRA MANARA",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -1020,7 +1020,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "DAVI LUIZ GERALDO DOS SANTOS",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -1052,7 +1052,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "GUILHERME CORREA GUIMARAES RODRIGUES",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -1356,7 +1356,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "AGATHA MILENA MOREIRA MONTEIRO",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 20,
@@ -1484,7 +1484,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LORENZO FRANCO LEAL",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 28,
@@ -1564,7 +1564,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MATEUS OLIVEIRA TRAVASSOS",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 24,
@@ -2092,7 +2092,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "DIEGO LEME GALHARDO DE GOES",
     "escola": "André Franco Montoro, Dr.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 56,
@@ -2140,7 +2140,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MANUELLA REIS CARVALHO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -2252,7 +2252,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANTONY WALIFER CLIVE RODOLFO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -2316,7 +2316,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HEITOR RAFAEL VARELLA CAMARGO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -2476,7 +2476,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MILA LOUISE DE ANDRADE SOUTO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -2540,7 +2540,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "CHRISTOPHER WILLIAM DE MATOS BUENO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 13,
@@ -2892,7 +2892,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ERICK GONCALVES NEVES",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 13,
@@ -2924,7 +2924,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HENRIQUE MOURA DE FREITAS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -2956,7 +2956,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ISAAC GUARINO CESAR CASTILHO MARNE",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -3116,7 +3116,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "PEDRO HENRIQUE CARIEL DOS SANTOS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 59,
@@ -3788,7 +3788,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "CHARLES DOS SANTOS",
     "escola": "Arthur de Andrade",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -3868,7 +3868,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HEITOR VALENTE DOS SANTOS RIBEIRO",
     "escola": "Arthur de Andrade",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 23,
@@ -3900,7 +3900,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JOAO DAVI DOS SANTOS MOREIRA GETULIO",
     "escola": "Arthur de Andrade",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 19,
@@ -3996,7 +3996,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "PIERRE NICOLAS QUEIROZ GUIMARAES",
     "escola": "Arthur de Andrade",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -4044,7 +4044,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ISADORA RONCOLATO PACIFICO",
     "escola": "Arthur de Andrade",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -4412,7 +4412,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "BERNARDO AUGUSTO DOS SANTOS",
     "escola": "Arthur de Andrade",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -5484,7 +5484,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ELOA TRAVELLINI FEKETT VASCONCELOS",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -5932,7 +5932,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "VITORIA DOS REIS XAVIER MARTINS",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -5948,7 +5948,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIANA CRISTINA DE FARIA FERNANDES",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -6028,7 +6028,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANA LIVIA ALVES TEODORO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -6364,7 +6364,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "BENTO MIGUEL DOS SANTOS MELO",
     "escola": "Félix Adib Miguel",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -6396,7 +6396,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HEITOR GIUDICE BORGES",
     "escola": "Félix Adib Miguel",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -6572,7 +6572,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "SAMUEL ANDRADE DE PAULA",
     "escola": "Félix Adib Miguel",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -6604,7 +6604,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MANUELA OLIVEIRA NUNES",
     "escola": "Félix Adib Miguel",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -6700,7 +6700,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "GABRIEL FARIA DE MENEZES",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -6908,7 +6908,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "BERNARDO AUGUSTO ALVES DA SILVA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 53,
@@ -7036,7 +7036,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LAILA MARIANO FREITAS",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 69,
@@ -7164,7 +7164,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "CALEB AZEVEDO DA SILVA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -7244,7 +7244,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LUCAS GABRIEL BARBOSA FERREIRA DE MATTOS",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -7292,7 +7292,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "VITÓRIA CRISTINA DA SILVA AGUIAR",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -7372,7 +7372,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANTHONY FRACASSO FANCIO",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -7404,7 +7404,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ARTHUR DE SOUZA MAGALHAES SILVA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 58,
@@ -7452,7 +7452,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HELENA DE PAULA VIEIRA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 54,
@@ -7532,7 +7532,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MAITE ELOA COSTA PEREIRA MOREIRA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 56,
@@ -7580,7 +7580,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MIRELLA OLIVEIRA DOS SANTOS",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 61,
@@ -7676,7 +7676,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JOHN PETER MOREIRA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -7708,7 +7708,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANTONELLA DOS REIS ALMEIDA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 55,
@@ -7724,7 +7724,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "AURORA BARBOSA DE SOUZA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -7756,7 +7756,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ELI DA SILVA ANDRADE",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -7836,7 +7836,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LORENZO LUCCA CINACHI DA CUNHA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -7996,7 +7996,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "VINICIUS STRAUS DOS SANTOS",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 3,
@@ -8764,7 +8764,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ISAAC GABRIEL NASCIMENTO SANTOS",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -8924,7 +8924,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "SOPHIE CHARLOTTE BOM",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 13,
@@ -9084,7 +9084,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "DAVI HENRIQUE ARAUJO BUENO",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -9164,7 +9164,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ISADORA CAMILO BOTH",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -9228,7 +9228,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA CLARA LOPES FERNANDES",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -9292,7 +9292,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ALICE SOUZA OLIVEIRA",
     "escola": "Jairo Monteiro, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -9356,7 +9356,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LIVIA CRISTINA LUZ FELIPE",
     "escola": "Jairo Monteiro, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 18,
@@ -9388,7 +9388,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MIRIA VICTORIA SILVA ALVES DE ALMEIDA",
     "escola": "Jairo Monteiro, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -9404,7 +9404,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "NOAH MAIA FLORES",
     "escola": "Jairo Monteiro, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 21,
@@ -9484,7 +9484,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "GAEL BARREIRA CASTRO",
     "escola": "Jairo Monteiro, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -10268,7 +10268,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "THEODORO SCAURI FERRAZ",
     "escola": "João Cesário",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -10396,7 +10396,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANNA ALICYA DA SILVA LEITE",
     "escola": "João Cesário",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -10412,7 +10412,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANNA JULIA DA SILVA NASCIMENTO ROSA",
     "escola": "João Cesário",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -10460,7 +10460,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "DAISY GABRIELE DE JESUS",
     "escola": "João Cesário",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 14,
@@ -10652,7 +10652,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "WILLIAN MIGUEL VIEIRA CHARLEAUX DE CAMPOS",
     "escola": "João Cesário",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -10748,7 +10748,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "DAVI LUCCA SANTANA",
     "escola": "João Cesário",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 54,
@@ -10764,7 +10764,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ELISA SOARES DE MOURA BATISTA",
     "escola": "João Cesário",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -10876,7 +10876,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JOANA MEDEIROS DE AQUINO",
     "escola": "João Cesário",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -10924,7 +10924,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LAURA GABRIELY GUIMARAES DOS SANTOS",
     "escola": "João Cesário",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -11164,7 +11164,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "CONRADO RESENDE DE FREITAS",
     "escola": "João Cesário",
     "turma": "1º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -11244,7 +11244,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HENRIQUE MAGALHAES PIEDADE",
     "escola": "João Cesário",
     "turma": "1º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 55,
@@ -11468,7 +11468,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HEITOR GOMES BICUDO MORAIS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -11516,7 +11516,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIANA ROQUE TEIXEIRA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -11564,7 +11564,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "PEDRO WILLIAM MACEDO DA SILVA MANDU",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 12,
@@ -11612,7 +11612,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LARA EMANUELLY EVARISTO SANTANA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 13,
@@ -11628,7 +11628,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LORENZO FELIPE DA CRUZ BATISTA DE SOUZA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 14,
@@ -11772,7 +11772,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "IGOR GABRIEL CORREA DA SILVA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 18,
@@ -11900,7 +11900,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "VALENTINA EMANUELLE ROSA BRAGA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 14,
@@ -12156,7 +12156,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "WILIAN MATHEUS SILVA DE OLIVEIRA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 14,
@@ -12220,7 +12220,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HELLENA DE PAULA MARINHO",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -12252,7 +12252,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANNA MIRELLA VIEIRA DE BRITO",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -12364,7 +12364,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA ALICE DE ALMEIDA ARAUJO",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 99,
@@ -12396,7 +12396,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MIGUEL BASSI DA SILVA NASCIMENTO MAGINA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 20,
@@ -12492,7 +12492,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ISABELLA SILVA QUEIROZ",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 25,
@@ -12700,7 +12700,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA ALICIA DE PAULA BASSANELI",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -12780,7 +12780,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANTHONELLA VALENTINA DOS SANTOS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO E",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -12796,7 +12796,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "EMANUELLY GOUVEA DE JESUS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO E",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 12,
@@ -12908,7 +12908,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ISAIAS DE SOUZA MERIGHI",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "1º ANO F",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 14,
@@ -13308,7 +13308,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA ANTONELLA PARENTE CARVALHO CORREA LEITE",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -13324,7 +13324,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA TEREZA FERREIRA E SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -13388,7 +13388,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "GIOVANNA OLIVEIRA DE SOUZA SANTOS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -13484,7 +13484,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "DAVI TEIXEIRA DOS REIS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -13692,7 +13692,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "POLIANA DE FRANÇA CESARINO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -13788,7 +13788,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "CECILIA OLIVEIRA TEIXEIRA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 29,
@@ -13804,7 +13804,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "DAVI CARLOS GOMES DA SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 21,
@@ -13980,7 +13980,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA HELOÍSA DOLORES DOS SANTOS FREITAS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -14540,7 +14540,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "VITORIA VALENTINA COELHO DA SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "1º ANO E",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 12,
@@ -14940,7 +14940,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "CHLOE DA SILVA PEREIRA",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 13,
@@ -14972,7 +14972,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "DEREK NOBLAC DE SOUZA",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 13,
@@ -15052,7 +15052,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ISABELLA VITORIA OLIVEIRA DE LIMA",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 14,
@@ -15100,7 +15100,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "SAMUEL FELIPE FERNANDES CLARO",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 20,
@@ -16108,7 +16108,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LUIS PAULO GOMES DOS SANTOS",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -16268,7 +16268,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LUCAS MATOS MARQUES DE MOURA",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 52,
@@ -16780,7 +16780,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "KALINE VITORIA RAMOS CONCEIÇAO",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 51,
@@ -16972,7 +16972,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ENZO GABRIEL DE OLIVEIRA",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -17164,7 +17164,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MATHEUS MOREIRA MORGADO",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -17244,7 +17244,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "SOPHIA FERNANDA MARINHO DA SILVA",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 12,
@@ -17276,7 +17276,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "TIAGO DOMICIANO DA SILVA",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 18,
@@ -17356,7 +17356,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ALANA DE JESUS NUNES TIBURCIO",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -17372,7 +17372,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANTÔNIO GOMES CABRAL CARDOSO",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -17708,7 +17708,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ALICE MADONA PAIM BERNARDES",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -17788,7 +17788,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HELENA MATOS DOS SANTOS NASCIMENTO",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -17804,7 +17804,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HENRIQUE MIGUEL VITORINO MUNIZ",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 18,
@@ -17852,7 +17852,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "KAUE LOBO DE MELO",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -17900,7 +17900,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LYRIA MARIA ALVES DOS SANTOS",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -17932,7 +17932,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MATHEUS JOSE DA COSTA",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -18188,7 +18188,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ELIAS DANIEL SALGADO DOS SANTOS ELOI",
     "escola": "Maria Helena Ribeiro Vilela, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 12,
@@ -18236,7 +18236,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LARISSA SALDANHA APOLINARIO",
     "escola": "Maria Helena Ribeiro Vilela, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -18348,7 +18348,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANNA HELENA DA SILVA PEREIRA",
     "escola": "Maria Helena Ribeiro Vilela, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -18972,7 +18972,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA OLIVEIRA DA SILVA",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 54,
@@ -19004,7 +19004,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "NATHAN NUNES VIEIRA",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -19068,7 +19068,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ELOAH DOS SANTOS FONSECA",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -19244,7 +19244,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LUIS MIGUEL DE MELO SANTOS SILVA",
     "escola": "Maria Zara Miné, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -19260,7 +19260,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MIGUEL SIQUEIRA LEITE",
     "escola": "Maria Zara Miné, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -19308,7 +19308,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "THAYLA COSTA DE ALMEIDA LEMES",
     "escola": "Maria Zara Miné, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -19516,7 +19516,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA LAURA RIBEIRO SILVA",
     "escola": "Maria Zara Miné, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 23,
@@ -19708,7 +19708,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA JULIA DA SILVA CASTRO",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -19964,7 +19964,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ARTHUR DE OLIVEIRA FREITAS",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -20060,7 +20060,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "IAN GABRIEL SAMPAIO MACHADO",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -20572,7 +20572,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LARA SERAFIM DA SILVA GODOY",
     "escola": "Mário de Assis César, Prof.",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -20860,7 +20860,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MAJU ROCHA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -21148,7 +21148,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HEITHOR HUGO CURSINO FERREIRA",
     "escola": "Moacyr de Almeida",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -21580,7 +21580,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "SAMUEL MARQUES BUENO",
     "escola": "Odete Correa Madureira",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -21628,7 +21628,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANA CLARA FERREIRA SANTOS MOURA",
     "escola": "Odete Correa Madureira",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -21676,7 +21676,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JOAO GABRIEL ALVES COSTA",
     "escola": "Odete Correa Madureira",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 55,
@@ -21756,7 +21756,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "THEO DE ARAUJO CARDOSO",
     "escola": "Odete Correa Madureira",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 13,
@@ -21804,7 +21804,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "GAEL PAULINO SABOIA",
     "escola": "Odete Correa Madureira",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -21996,7 +21996,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JOAO LUCAS SANTOS SILVA",
     "escola": "Odete Correa Madureira",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -22188,7 +22188,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANA LAURA DOS SANTOS",
     "escola": "Orlando Pires, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 12,
@@ -22204,7 +22204,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ELOA GABRIELLY DE SOUZA THEODORO",
     "escola": "Orlando Pires, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -22284,7 +22284,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JOSE MIGUEL BICUDO APOLINARIO",
     "escola": "Orlando Pires, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -22300,7 +22300,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LAVINIA DE CARVALHO SILVA",
     "escola": "Orlando Pires, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 17,
@@ -22380,7 +22380,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MURILLO SIMOES FERREIRA",
     "escola": "Orlando Pires, Prof.",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 12,
@@ -23020,7 +23020,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "THEO HENRIQUE JESUS DE CARVALHO",
     "escola": "Padre Zezinho",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -23052,7 +23052,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "VITOR MIGUEL BICUDO CESARINO",
     "escola": "Padre Zezinho",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 27,
@@ -23228,7 +23228,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JEAN VITORIANO OLIVEIRA",
     "escola": "Padre Zezinho",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -23388,7 +23388,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ARTHUR DOS SANTOS LOPES",
     "escola": "Padre Zezinho",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -23516,7 +23516,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HEITOR ALMEIDA ELISIARIO",
     "escola": "Padre Zezinho",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -23564,7 +23564,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JOAO PEDRO NOGUEIRA LINHARES MARTINS",
     "escola": "Padre Zezinho",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 55,
@@ -23596,7 +23596,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MARIA LUISA EFIGENIO REIS",
     "escola": "Padre Zezinho",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -23964,7 +23964,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "HELENA LARA BOANI DUBSKY",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -24172,7 +24172,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ENZO DE ALMEIDA MARTINEZ",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -24300,7 +24300,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MIRELY VITORIA RIBEIRO",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -24700,7 +24700,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MANUELA APARECIDA NICOLETTI BONFIM",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 21,
@@ -25052,7 +25052,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ANA VITORIA RIBEIRO DE ANDRADE",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -25132,7 +25132,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LIZ EDUARDA MILANI DOS SANTOS",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -25404,7 +25404,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "JOAO PAULO MARCONDES DE OLIVEIRA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 20,
@@ -25436,7 +25436,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LIVIA ANDRADE TEODORO",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -25532,7 +25532,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "NICOLLY DUARTE DE OLIVEIRA JOANA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "1º ANO D",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 21,
@@ -26012,7 +26012,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MELLISSA VICTORIA MARTINS BENTO",
     "escola": "Ruth Azevedo Romeiro, Profª",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 18,
@@ -26316,7 +26316,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "KALEBE GONCALVES MONTEIRO DE BARROS",
     "escola": "Serafim Ferreira",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -26348,7 +26348,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "MAISA PEREIRA REGIS",
     "escola": "Serafim Ferreira",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 55,
@@ -26732,7 +26732,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "OLIVIA MARQUES DE CARVALHO",
     "escola": "Serafim Ferreira",
     "turma": "1º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 20,
@@ -27068,7 +27068,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LUKA SAMUEL DA SILVA FERREIRA ALVES",
     "escola": "Vito Ardito",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 12,
@@ -27132,7 +27132,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "THALES GABRIEL ARAUJO",
     "escola": "Vito Ardito",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 21,
@@ -27212,7 +27212,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "BRYAN WILLIAM SILVA",
     "escola": "Vito Ardito",
     "turma": "1º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -27436,7 +27436,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "ARTHUR LEITE DO NASCIMENTO",
     "escola": "Yvone Ap. Arantes Corrêa, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -27500,7 +27500,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "BRYAN ROCHA SIQUEIRA",
     "escola": "Yvone Ap. Arantes Corrêa, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 18,
@@ -27564,7 +27564,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "LIA RIBEIRO BASTOS",
     "escola": "Yvone Ap. Arantes Corrêa, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -27628,7 +27628,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "SAMUEL HENRIQUE CLARO DOS SANTOS",
     "escola": "Yvone Ap. Arantes Corrêa, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,
@@ -27692,7 +27692,7 @@ export const FIRST_YEAR_STUDENTS: FirstYearStudent[] = [
     "name": "VICTORIA EMANUELLY SOARES DE SOUZA",
     "escola": "Yvone Ap. Arantes Corrêa, Profª",
     "turma": "1º ANO A",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 11,

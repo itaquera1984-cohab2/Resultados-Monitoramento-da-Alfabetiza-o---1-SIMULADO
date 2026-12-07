@@ -11,7 +11,12 @@
     "lint": "tsc --noEmit",
     "verify:student-markers": "node --import tsx scripts/verify-nee.ts",
     "import:bolsa-familia": "node --import tsx scripts/import-bolsa-familia.ts",
-    "import:special-education": "node --import tsx scripts/import-special-education-students.ts"
+    "import:special-education": "node --import tsx scripts/import-special-education-students.ts",
+    "build:simulado1-2ano": "node --import tsx scripts/build-simulado1-2ano.ts",
+    "verify:second-year": "node --import tsx scripts/verify-second-year.ts",
+    "verify:first-year": "node --import tsx scripts/verify-first-year.ts",
+    "verify:auth": "node --import tsx scripts/verify-auth.ts",
+    "auth:hash": "node scripts/auth-hash.mjs"
   },
   "dependencies": {
     "@google/genai": "^1.29.0",

@@ -31,9 +31,9 @@ export const THIRD_YEAR_IMPORT_SUMMARY = {
     "N1": 46,
     "N2": 39,
     "N3": 164,
-    "N4": 6,
-    "LI": 824,
-    "LF": 569
+    "N4": 7,
+    "LI": 305,
+    "LF": 1087
   },
   "modes": {
     "Não leu": 46,
@@ -742,7 +742,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELLA ALVES MOREIRA",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -1030,7 +1030,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO GABRIEL BARROS SANTOS DO AMARAL",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -1142,7 +1142,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KAMYLEEN FERNANDES PEREIRA DE ASSIS DUARTE",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -1190,7 +1190,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA SOPHIA DA SILVA MACEDO",
     "escola": "Abdias Júnior Santiago e Silva",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -1366,7 +1366,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALLYSON DANILO MOURA TEODORO",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -1478,7 +1478,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISABELLY MARIA DA SILVA FERREIRA",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -1574,7 +1574,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS DANIEL DE FARIA",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -1686,7 +1686,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "AYLLA VITORIA GONCALVES DOS SANTOS",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -1718,7 +1718,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GABRIELA BEATRIZ SOARES DOS SANTOS",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -1814,7 +1814,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZ FERNANDO MATIAS DE OLIVEIRA FARIA",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -1846,7 +1846,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA GEOVANNA OCIREU DE OLIVEIRA",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -1910,7 +1910,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO MIGUEL DE OLIVEIRA SILVA",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -2022,7 +2022,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLY BUENO DA SILVA",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -2102,7 +2102,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KIARA LIDIA DA SILVA SANTOS",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -2166,7 +2166,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA EDUARDA DA SILVA OLIVEIRA",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -2262,7 +2262,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RAYLANE ESTEVAM DA SILVA",
     "escola": "Alexandre Machado Salgado, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -2294,7 +2294,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "AGATHA MAMEDE GUIMARAES",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -2326,7 +2326,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA LAURA MELLO DE MOURA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -2342,7 +2342,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANTONELLA FRANCO DE OLIVEIRA ALMEIDA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -2358,7 +2358,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CARLOS EDUARDO PALENCIO DE ALMEIDA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -2422,7 +2422,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO VITOR DE MELLO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -2438,7 +2438,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KAUA FERRARI DE SOUZA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -2534,7 +2534,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA ALICE CARDOSO JUNQUEIRA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 54,
@@ -2550,7 +2550,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA CECILIA DE SOUZA REIS",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -2614,7 +2614,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL RIBEIRO DE SOUZA SANTOS",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 27,
@@ -2646,7 +2646,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA SOPHIA REZENDE PEREIRA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -2710,7 +2710,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BERNARDO MUNHOS FIORE DE OLIVEIRA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -2742,7 +2742,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOA CAMARGO FELIPE",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -2758,7 +2758,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LEONARDO OTSURU LOPES",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -2790,7 +2790,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUARA VITORIA RODRIGUES DE LIMA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -2822,7 +2822,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA CECILIA BUENO DE SOUZA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -2854,7 +2854,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL LORENZZO TORQUATO CARDOSO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -2886,7 +2886,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VERONICA FERREIRA DE CASTRO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -2918,7 +2918,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANNA MARIA RODRIGUES GALVAO DA SILVA",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -2934,7 +2934,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MILENA FREITAS DE SOUZA FRANCO",
     "escola": "André Franco Montoro, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -2982,7 +2982,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BRYAN VITORINO BARROS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -2998,7 +2998,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI LUCAS PEREIRA DOS SANTOS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -3014,7 +3014,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GABRIEL ROMAO DA SILVA",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -3030,7 +3030,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELENA DE CARVALHO SANTOS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -3046,7 +3046,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOISE ALVARENGA DOMINONE CESAR",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -3126,7 +3126,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA VITORIA DE MOURA AZARIAS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -3158,7 +3158,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIRIA OLIVEIRA CAETANO DA SILVA",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -3190,7 +3190,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO HENRIQUE FERMINO DOS SANTOS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -3206,7 +3206,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SOPHIA CINACHI BICUDO",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -3302,7 +3302,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SOPHIA EMANUELLE DOS SANTOS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -3318,7 +3318,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CAROLINA DOS SANTOS LUZ",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -3334,7 +3334,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ADRIAN HENRIQUE DE CAMPOS OLIVEIRA",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -3350,7 +3350,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE BEATRIZ VIEIRA BARBOSA",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -3382,7 +3382,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELENA MANOELLE DE MOURA SANTOS",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -3398,7 +3398,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOA CAROLINE DA SILVA JUVENAL",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -3414,7 +3414,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOISA LAMONIE BRAGA",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -3430,7 +3430,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "INGRID RIBEIRO FABRE",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -3478,7 +3478,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS EDUARDO MACHADO BARBOSA",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -3526,7 +3526,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MELISSA DANTAS CORREA",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -3718,7 +3718,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MELISSA VITORIA FELISARDO BOANI NUNES",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -3734,7 +3734,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VICTOR HUGO INÁCIO CAMPOS SALES",
     "escola": "Ângelo Paz da Silva, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -3750,7 +3750,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALYCE EMANUELY DA SILVA BARBOSA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -3766,7 +3766,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANNA LAURA SANTOS DA SILVA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 31,
@@ -3782,7 +3782,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR GABRIEL SANTOS DA SILVA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -3878,7 +3878,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HENRIQUE DA SILVA ARLOCHI RODRIGUES",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -3894,7 +3894,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAQUIM ARLOCHI RODRIGUES DE SOUSA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -3974,7 +3974,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAISA NOVAIS DE LIMA E SILVA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -4022,7 +4022,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIRELLA CORREA XAVIER",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -4054,7 +4054,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SARAH MANOELE MOREIRA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -4118,7 +4118,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI LUCAS DA SILVA PERES SANTOS",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -4134,7 +4134,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "AGEU LUIS JESUS DOS SANTOS PIRES",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -4198,7 +4198,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOA ALEXIA DA SILVA SOUZA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -4214,7 +4214,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOA MARTINS OLIVEIRA DA SILVA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -4230,7 +4230,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JHONATAN APOLINARIO RIBEIRO",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -4246,7 +4246,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KEVIN RODRIGUES DE SOUZA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -4294,7 +4294,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARCOS LUIZ DA SILVA ERNEGA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -4326,7 +4326,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA CLAUDIA DO AMARANTE BOTAO",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -4358,7 +4358,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA LUIZA SILVA DE ALENCAR",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -4406,7 +4406,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SAMUEL DO CARMO ASSUNCAO",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -4502,7 +4502,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR HENRIQUE OLIVEIRA LARANJEIRA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -4518,7 +4518,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR MIGUEL ARAUJO DANIEL",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -4534,7 +4534,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CLARA LIZ PRADO DA SILVA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -4550,7 +4550,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI LUCCA DOS SANTOS SOARES",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -4646,7 +4646,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KAUANNE MANOELLA QUEIROZ DA SILVA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -4662,7 +4662,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA RAPHAELY DA SILVA TORQUATO",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -4726,7 +4726,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MURILO DAVI DE ASSIS SALDANHA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -4742,7 +4742,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PALOMA KARINE SOARES BENEDITA",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -4806,7 +4806,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA CLARA ANGELOZI RIBEIRO LEAL",
     "escola": "Arthur de Andrade",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "N4",
     "s1Details": {
       "modo": "Leu",
       "palavras": 51,
@@ -4838,7 +4838,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE ABREU DA SILVA",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -4870,7 +4870,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CECILIA MONTEIRO DA SILVA",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -4886,7 +4886,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CHARBEL SALLOUM DOURI",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -4902,7 +4902,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMILLY EMANUELLE MOREIRA DA SILVA",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -4918,7 +4918,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GIOVANA SAYURI ISIARA",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -4966,7 +4966,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA FERNANDA DA SILVA MOREIRA ANDRADE",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -5014,7 +5014,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SAMUEL SILVEIRA FONSECA",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -5030,7 +5030,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "TARCISO DE BARROS MIGUEL GARCIA",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -5062,7 +5062,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VITOR MAGALHAES NAKANO BARROS",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -5078,7 +5078,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LEVY VICTOR MACHADO CURSINO",
     "escola": "Augusto César Ribeiro",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 31,
@@ -5222,7 +5222,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA MARIA MOREIRA ROSA",
     "escola": "Dulce Pedrosa Romeiro Guimarães",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -5286,7 +5286,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA VITORIA SILVA DE SIQUEIRA",
     "escola": "Dulce Pedrosa Romeiro Guimarães",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -5398,7 +5398,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANNA JULIA FERREIRA DE SOUZA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -5430,7 +5430,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANTONELLA SILVA FERREIRA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -5446,7 +5446,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANTONIO CARLOS DE SOUZA DA SILVA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -5510,7 +5510,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO NUNES DOS SANTOS",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -5606,7 +5606,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LETICIA SANCHES",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -5622,7 +5622,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUANNA MELANIE GOMES DA SILVA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -5638,7 +5638,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELA DE ANDRADE MOREIRA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -5718,7 +5718,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "THAIS HELENA SOUZA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -5766,7 +5766,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE SALUSTIANO PEDROSA DE MENEZES",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -5782,7 +5782,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE SANCHES",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -5798,7 +5798,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANNY HELOISA RODRIGUES SILVA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -5846,7 +5846,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLY EDUARDA RODRIGUES MONTEIRO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -5878,7 +5878,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELENA VITORIA DA SILVA ROSA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -5894,7 +5894,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOISA VICTORIA DA SILVA MELO FRANCO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -5910,7 +5910,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISABELA DOS ANJOS CAVALCANTE",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -5974,7 +5974,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS HENRIQUE DA SILVA FIALHO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -6006,7 +6006,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAISA LORRAYNE DA SILVA ALVES",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -6022,7 +6022,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELLA XAVIER ANTUNES DOS SANTOS",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -6054,7 +6054,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VITHOR HUGO DOS SANTOS OLEGARIO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -6102,7 +6102,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DIOGO LUAN FERRAZ GOULART DA SILVA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -6118,7 +6118,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO GABRIEL BOANI DE OLIVEIRA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -6150,7 +6150,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA MANDU RIBEIRO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -6230,7 +6230,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO MAXWEL GABRIEL ARAUJO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -6246,7 +6246,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "REINALDO CORREA NETO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -6278,7 +6278,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RUAN CARLOS AQUINO DA SILVA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -6326,7 +6326,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELIZA MARIA MACHADO MOREIRA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -6358,7 +6358,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE DE SOUZA PONTES",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -6438,7 +6438,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "FELIPE LORENZO SANTOS SILVA DE LIMA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -6566,7 +6566,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA GIOVANA MACHADO OLIVEIRA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -6662,7 +6662,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YURI MARQUES CARDOSO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -6678,7 +6678,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAYTE MOREIRA DE SOUZA",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -6694,7 +6694,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLY ALVES GRACIANO",
     "escola": "Elias Bargis Mathias, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -6726,7 +6726,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR JULIANO DE CARVALHO",
     "escola": "Félix Adib Miguel",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -6838,7 +6838,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LIVIA ANDRADE COSTA SANTOS",
     "escola": "Félix Adib Miguel",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -6854,7 +6854,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZ FELIPE DOS SANTOS NASCIMENTO",
     "escola": "Félix Adib Miguel",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -6870,7 +6870,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZ FERNANDO FERREIRA PIMENTEL",
     "escola": "Félix Adib Miguel",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -6886,7 +6886,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA CLARA DE SOUZA AQUINO",
     "escola": "Félix Adib Miguel",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -6918,7 +6918,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MELISSA GABRIELLY FELIX PIERINI",
     "escola": "Félix Adib Miguel",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -6982,7 +6982,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO MIGUEL DE ALMEIDA NOTARI CHESTER",
     "escola": "Félix Adib Miguel",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -7046,7 +7046,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOAH PASSOS DA COSTA SARAIVA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -7062,7 +7062,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GUSTAVO DINIZ MACHADO",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -7094,7 +7094,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA DOS SANTOS SILVESTRE",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -7110,7 +7110,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LORENZO MOREIRA DE LIMA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -7222,7 +7222,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VALENTINA PEREIRA ANEAS DA FONSECA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -7318,7 +7318,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELENA ALVES SOUZA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -7382,7 +7382,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MELINA NEROSI PEREIRA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -7414,7 +7414,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RAFAEL LOBATO MONTEIRO",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -7462,7 +7462,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PABLO MIGUEL ALMEIDA SOARES",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -7542,7 +7542,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GIOVANA MELO VELOSO",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -7558,7 +7558,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELENA RODRIGUES DOS SANTOS ALMEIDA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -7590,7 +7590,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JULIO MIGUEL RIBEIRO DO AMARAL",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -7606,7 +7606,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA MARIA SALVADOR",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -7638,7 +7638,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA CECILIA DE JESUS QUINTANILHA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -7670,7 +7670,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL LORENZO DE OLIVEIRA VIANA",
     "escola": "Francisco de Assis César, Dr.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -7734,7 +7734,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "AILEE MARIA PEREIRA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -7750,7 +7750,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE FIGUEIREDO ALVES DE TOLEDO",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -7814,7 +7814,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HEITOR RAMOS FLAUZINO",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 28,
@@ -7830,7 +7830,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOISA MANUELY HONORATO SILVA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -7846,7 +7846,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KENJI YUITI POMPEU ARAI",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 31,
@@ -7878,7 +7878,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAITE TEIXEIRA PESSETI",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -7894,7 +7894,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA FERNANDA MENDES CUNHA CRUZ",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -7958,7 +7958,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "THEODORA FERREIRA DE ALMEIDA VASCONCELOS",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -8006,7 +8006,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SOPHIA ROSA DIAS MATIAS",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -8086,7 +8086,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOANA AYUMI SONODA",
     "escola": "Gilda Piorini Molica, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -8486,7 +8486,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA ALICE SANTOS DA SILVA",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -8614,7 +8614,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SARAH ROSARIO BUENO ROMEIRO",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -8742,7 +8742,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BENICIO PUPIO MAGALHÃES GOMES",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -8854,7 +8854,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JULLYA DA SILVA BISPO",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -9014,7 +9014,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA LIMA PEREIRA",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -9158,7 +9158,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LORENZO RICHARD DE ANDRADE PRADO",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -9206,7 +9206,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NICOLLY CRISTINA DE MELO GOMES",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -9222,7 +9222,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "REBECA CORREA LEITE MOTA",
     "escola": "Isabel do Carmo Nogueira, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -9286,7 +9286,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA LIVIA FERREIRA SILVA",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -9302,7 +9302,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA LIVIA QUEVEDO BARRETO",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -9334,7 +9334,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CAMILLY SONIA MOREIRA RODRIGUES",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 29,
@@ -9366,7 +9366,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO NOVAES DE OLIVEIRA",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -9398,7 +9398,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HEITOR DA SILVA LUIZ PIRES",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -9430,7 +9430,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO MIGUEL DOS SANTOS LIMA",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -9478,7 +9478,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LEONARDO DOS SANTOS BARBOSA",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -9510,7 +9510,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUAN DE CAMPOS GUIMARAES",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -9542,7 +9542,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA CLARA NOGUEIRA DA SILVA",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -9558,7 +9558,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA HELLENA FERREIRA DA SILVA",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -9622,7 +9622,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "STELLA APARECIDA EUGENIO ZANETE",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -9654,7 +9654,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZ HENRIQUE DA FONSECA CESAR FERREIRA",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -9670,7 +9670,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NICOLLY FERNANDA FRANCISCO DE CAMPOS",
     "escola": "João Cesário",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -9926,7 +9926,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA LUIZA SOUZA GALVAO",
     "escola": "João Cesário",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -9958,7 +9958,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MATHEUS OLIVEIRA SOUZA",
     "escola": "João Cesário",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 52,
@@ -9974,7 +9974,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MELISSA HELENA DE ALMEIDA GUIMARAES DE FREITAS SILVA",
     "escola": "João Cesário",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -10022,7 +10022,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RAIANE REBECA DINIZ ALVES",
     "escola": "João Cesário",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 51,
@@ -10038,7 +10038,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "REBECA BEATRIZ VITURIANO DO NASCIMENTO",
     "escola": "João Cesário",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -10054,7 +10054,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SAMUEL CORDEIRO RAMOS",
     "escola": "João Cesário",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -10102,7 +10102,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICIA MASSARIN",
     "escola": "João Cesário",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -10134,7 +10134,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR PAULA DE SOUZA",
     "escola": "João Cesário",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -10198,7 +10198,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO EDUARDO MONTEIRO MARCONDES",
     "escola": "João Cesário",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -10246,7 +10246,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISAAC WILLIANS FERNANDES",
     "escola": "João Cesário",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -10294,7 +10294,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELA MOURA LIMA SOARES",
     "escola": "João Cesário",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -10406,7 +10406,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SOPHIA VITORIA DE CAMPOS PEREIRA",
     "escola": "João Cesário",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -10534,7 +10534,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EZEQUIEL ALECIO GONÇALVES JUNIOR",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -10614,7 +10614,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JULYANA OCTACILIO DA SILVA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -10694,7 +10694,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MURILO DE PAULA MARIANO DA SILVA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -10742,7 +10742,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VICTORIA DA SILVA CONCEICAO",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -10774,7 +10774,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KIMBERLY VITORIA SILVA DE JESUS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -10966,7 +10966,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NIKOLLE VITORIA BENTO SABINO",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -10982,7 +10982,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RHAYANNE MARIANA REIS DOS SANTOS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -11046,7 +11046,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOISA RAFAELA DE OLIVEIRA SANTOS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -11062,7 +11062,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS GARCIA DINIZ ARRUDA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -11110,7 +11110,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA EDUARDA PEREIRA SIQUEIRA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -11158,7 +11158,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ERICK ANDREW DA SILVA SANTOS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -11238,7 +11238,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA HELENA DE PAULA MIRANDA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -11254,7 +11254,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA OLIVEIRA DE LIMA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -11286,7 +11286,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YURI ADRIELL LEMES DE OLIVEIRA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -11318,7 +11318,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAITE LORRAINY COSTA DE ALMEIDA SANTOS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 27,
@@ -11350,7 +11350,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELLA VALENTINA DOS SANTOS BOLSON",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -11382,7 +11382,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUAN GABRIEL DOS SANTOS DA CRUZ",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -11574,7 +11574,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO MIGUEL ALVES",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 56,
@@ -11622,7 +11622,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KIMBERLLY VITORIA DA SILVA FARIAS",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -11670,7 +11670,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MYLLENA MUCCI ORNELAS DE OLIVEIRA",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -11702,7 +11702,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "THIAGO LIMA MENDROT DA CRUZ",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -11766,7 +11766,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO GABRIEL GALDINO LOPES",
     "escola": "João Kolenda Lemos, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -11782,7 +11782,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALANYS CONSTANTINI GONCALVES",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -11814,7 +11814,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANGELINA MARIA MATTOS DOS ANJOS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -11926,7 +11926,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLE SILVA DOS SANTOS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -11974,7 +11974,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GABRIELLY SANCHES FORTES RODRIGUES",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -11990,7 +11990,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELENA OLIVEIRA MARANHAO LOPES",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -12054,7 +12054,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MURILLO DIAS GARUFFI PEDROSO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -12070,7 +12070,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NICOLAS CARDOSO CAVALCA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -12166,7 +12166,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARIELLA ALVARENGA FRANCA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -12198,7 +12198,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUEL ADRYAN PRADO PEREIRA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -12326,7 +12326,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUISA DE ALMEIDA RODRIGUES",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -12438,7 +12438,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RAFAEL GUIMARAES MELO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -12486,7 +12486,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ÁGATHA ALANA QUADRA DE ALMEIDA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -12502,7 +12502,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA ALICE DE SOUSA DIAS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -12534,7 +12534,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BRYAN MICAEL MARCELINO DA COSTA DE BARROS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -12550,7 +12550,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI SANTOS DA SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -12614,7 +12614,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOSEFER ANTONIO BALDONI",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -12630,7 +12630,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCCA CANDIDO MAIA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -12694,7 +12694,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIANA SEVERO MATSUURA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -12822,7 +12822,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARIEL ALVES DOS SANTOS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -12838,7 +12838,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR ALVES SCHNEIDER",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -12854,7 +12854,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR MIGUEL RODRIGUES DINIZ",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -12870,7 +12870,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI LUCAS COELHO MORAIS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -12886,7 +12886,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELISA DE SOUZA PORTELLA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 32,
@@ -12934,7 +12934,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISABELLA FERNANDA MAXIMO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -12950,7 +12950,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISIS GUIMARAES LEAL",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -12982,7 +12982,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO MURILLO ARAUJO LUIZ SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -13014,7 +13014,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LETICIA DOS SANTOS RANGEL DE CARVALHO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -13046,7 +13046,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL COSTA DE CARVALHO SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -13078,7 +13078,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NICOLAS GUILHERME DE OLIVEIRA SANTOS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -13094,7 +13094,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "OLIVER KELVIN DIAS SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -13110,7 +13110,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SOPHIA DE OLIVEIRA DA CRUZ",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -13126,7 +13126,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VITOR KAUALY BOGONI AZEVEDO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -13158,7 +13158,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "AGATTHA MARQUES DE OLIVEIRA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -13254,7 +13254,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOISA CAROLINE MAXIMO DE ASSIS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -13270,7 +13270,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JHENIFER RIBEIRO SILVERIO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -13286,7 +13286,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JULIA SANTOS DO NASCIMENTO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -13302,7 +13302,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LETICIA HELENA DE FREITAS SANTOS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -13318,7 +13318,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LORENZO MATEUS MAXIMO SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -13334,7 +13334,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZ HENRIQUE DA SILVA CARVALHO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -13430,7 +13430,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PIETRA SOUZA ALEXANDRE",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -13446,7 +13446,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "POLLYANA ALVES DOS SANTOS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -13462,7 +13462,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RAFAEL FARIA DA SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -13494,7 +13494,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VITOR HUGO RIBEIRO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO E",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -13574,7 +13574,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANTONELLA FERREIRA CURSINO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -13606,7 +13606,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLY VITORIA OLIVEIRA BASTOS DE FREITAS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -13622,7 +13622,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO GABRIEL DE SOUZA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -13670,7 +13670,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JORGE LORENZO MATIAS SANTOS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -13718,7 +13718,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA ISADORA COELHO RIBEIRO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -13734,7 +13734,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZ HENRIQUE DA SILVA FORTES RODRIGUES",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -13798,7 +13798,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO HENRIQUE DA SILVA DIAS",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -13814,7 +13814,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO LUCCA DOS SANTOS RODRIGUES",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -13830,7 +13830,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "TALITA ROBERTA DA CONCEICAO CASSIMIRO",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -13846,7 +13846,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "TALLES RAMOS DA SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -13862,7 +13862,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "WELLERSON PHELIPE MARCIANO RELOGEL",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -13878,7 +13878,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GIOVANNA MACHADO SILVA",
     "escola": "Joaquim Pereira Silva, Prof.",
     "turma": "3º ANO F",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -13910,7 +13910,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA CLARA DE CARVALHO",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -14038,7 +14038,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISABELLA LORRAYNE FREITAS PEREIRA",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -14086,7 +14086,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA ANTONIA DE OLIVEIRA CARVALHO",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 55,
@@ -14230,7 +14230,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELENA APARECIDA VIEIRA MACHADO",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -14278,7 +14278,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUARA MARIA DE CAMARGO RUIVO",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -14342,7 +14342,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MATHEUS KAUAN ISIDORO ROQUE",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -14406,7 +14406,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA JULIA COSTA MADALENA DE ARAUJO",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -14438,7 +14438,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ESTER VICTORIA DE OLIVEIRA RAMOS SOUZA",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -14502,7 +14502,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LARA EMANUELLY DOS SANTOS SILVA",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -14550,7 +14550,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NICOLAS HENRIQUE DA SILVA ROSA",
     "escola": "José Gonçalves da Silva (Seu Juquinha)",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -14614,7 +14614,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "AQUILES GREGORIO FREITAS",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -14630,7 +14630,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLY VITORIA MARCOS REIS",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -14678,7 +14678,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO GABRIEL DE OLIVEIRA",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -14726,7 +14726,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LILITH CAROLINE DA SILVA SOUZA",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -14742,7 +14742,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LORENA CAETANO FELICIANO",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -14758,7 +14758,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUARA ALVES DE SOUZA",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -14822,7 +14822,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL BARBOSA RITA DE MELLO",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -14886,7 +14886,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI MIGUEL BUENO RAMOS OLIVEIRA",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -14934,7 +14934,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOSE FELIPE DA SILVA BENEDITO",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 54,
@@ -14998,7 +14998,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LIVIA COSTA GREGORIO",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -15030,7 +15030,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUNNAH DE OLIVEIRA EMILIANO CARDOSO",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -15046,7 +15046,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA VALENTINA DA COSTA CAMARGO",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -15110,7 +15110,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VITOR MIGUEL GOMES",
     "escola": "Julieta Reale Vieira, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 32,
@@ -15206,7 +15206,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR HENRIQUE MOREIRA DOS SANTOS PRADO",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 51,
@@ -15222,7 +15222,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOA DIAS MARQUES",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 31,
@@ -15238,7 +15238,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HEITOR ROBERT SILVA COELHO DE SOUSA",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -15286,7 +15286,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISADORA GABRIELLY DOS SANTOS MONTEIRO",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -15462,7 +15462,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PIETRA VALENTINA GONCALVES SANTOS",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -15478,7 +15478,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SOFIA EMANUELLY MATHIAS DE SOUZA GUEDES",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 55,
@@ -15542,7 +15542,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA LUIZA DOS SANTOS ROSA",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -15558,7 +15558,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EDUARDA RIBEIRO DOS SANTOS",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -15606,7 +15606,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO MIGUEL RAMOS DE ARAUJO",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -15638,7 +15638,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO VICTOR SANTOS DE OLIVEIRA",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -15702,7 +15702,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA VITORIA CARDOSO",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -15814,7 +15814,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "THEODORO BICUDO OLIVEIRA",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -15846,7 +15846,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VITORIA GABRIELLY DA SILVA SANTOS",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -15862,7 +15862,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "WANDERSON GONZAGA DA SILVA",
     "escola": "Madalena Caltabiano S. Benjamim, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -16022,7 +16022,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO BORGES DE SOUZA",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -16038,7 +16038,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAVINNYA EMANUELLE FALLEIRO DA SILVA LUCIO",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -16054,7 +16054,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL HENRIQUE DA CRUZ CORREA",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -16102,7 +16102,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO BORGES DE SOUZA",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -16134,7 +16134,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SOPHIA LARA OLIVEIRA SILVA",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -16182,7 +16182,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YASMIN NICOLETTI IZIDORO",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 31,
@@ -16214,7 +16214,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HEITOR GABRIEL PEREIRA DE MELO",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -16342,7 +16342,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR MIGUEL DA SILVA LEITE",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -16358,7 +16358,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CARLOS MIGUEL OLIVEIRA DIAS",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -16390,7 +16390,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GABRIEL GASPAR SCHULZ",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -16406,7 +16406,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GEORGE FREDDY MIRANDA FILHO",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -16438,7 +16438,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA VIANA OLIVEIRA",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -16502,7 +16502,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS NOVAIS GOMES",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -16630,7 +16630,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISAAC GARCIA DE OLINDA CAMPOS",
     "escola": "Maria Ap. Arantes Vasques, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -16678,7 +16678,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SARA SIQUEIRA DE FARIA",
     "escola": "Maria Ap.C.de Souza, Profª",
     "turma": "MULTISSERIADA FUNDAMENTAL A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -16694,7 +16694,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GEOVANA DOS SANTOS DE ANDRADE",
     "escola": "Maria Ap.C.de Souza, Profª",
     "turma": "MULTISSERIADA FUNDAMENTAL A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -16710,7 +16710,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAURA LAUANY MARQUES MOREIRA",
     "escola": "Maria Ap.C.de Souza, Profª",
     "turma": "MULTISSERIADA FUNDAMENTAL A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -16726,7 +16726,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIAH YASMIN DA SILVA ARAUJO",
     "escola": "Maria Ap.C.de Souza, Profª",
     "turma": "MULTISSERIADA FUNDAMENTAL A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -16886,7 +16886,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZ FELIPE SOUZA DE MIRANDA",
     "escola": "Maria Helena Ribeiro Vilela, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -16934,7 +16934,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL ESTEVAM DA SILVA",
     "escola": "Maria Helena Ribeiro Vilela, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -17142,7 +17142,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOÁ REIS DE MOURA",
     "escola": "Maria Helena Ribeiro Vilela, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -17190,7 +17190,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KAYLAINE VITORIA CESAR",
     "escola": "Maria Helena Ribeiro Vilela, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -17206,7 +17206,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELLY MENDES DA SILVA",
     "escola": "Maria Helena Ribeiro Vilela, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -17286,7 +17286,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE CAVALCANTI DA SILVA",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -17302,7 +17302,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALÍCIA MENDES DIAS",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -17318,7 +17318,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BERNARDO HENRIQUE COSTA DE RESENDE",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -17334,7 +17334,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI LUIS SEBASTIAO DA SILVA",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -17446,7 +17446,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO PEDRO SILVA DA COSTA ANTONIO",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 31,
@@ -17462,7 +17462,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAVINIA TEODORO DE OLIVEIRA",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -17526,7 +17526,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEROLLA ELYZI NAVES DA SILVA",
     "escola": "Maria Madureira Salgado, Profª “Dona Minica”",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -17574,7 +17574,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA LIVIA DOMINGOS DOS REIS",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -17638,7 +17638,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DANIEL HENRIQUE FERREIRA HONORIO",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -17702,7 +17702,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISA LEMES TAMBORINDEGUY",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -17750,7 +17750,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOSE VITOR MILDEMBERGER PIRES",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -17814,7 +17814,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL DE LIMA BILORA",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -17846,7 +17846,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO SANTOS DE ALBUQUERQUE",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -17974,7 +17974,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO GABRIEL DA SILVA FREITAS",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -17990,7 +17990,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO PORFIRIO GONÇALVES",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -18006,7 +18006,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZA EDUARDA GOMES FERREIRA",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -18038,7 +18038,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELLA RAMOS MARCONDES MACHADO",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -18198,7 +18198,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YAGO DE MEDEIROS FAVATTO SUZANO SILVA",
     "escola": "Maria Zara Miné, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -18230,7 +18230,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE DIAS VIEIRA DA CRUZ",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -18278,7 +18278,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOAH MOREIRA DA SILVA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -18310,7 +18310,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GABRIELA GOUVEA SILVA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -18358,7 +18358,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO MIGUEL MOREIRA DIAS",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -18422,7 +18422,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARESSA GUIMARÃES DIANA OLIVEIRA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -18438,7 +18438,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO LUIS DA SILVA GOES",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -18454,7 +18454,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SABRYNE GABRIELLE SILVA DOS SANTOS",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -18550,7 +18550,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE MACHADO FARIA DOS SANTOS",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 28,
@@ -18598,7 +18598,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIS FERNANDO NUNES",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -18630,7 +18630,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIANA CAROLINA BERALDO FERREIRA DE SOUZA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -18646,7 +18646,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MATSYA FERREIRA RESENDE FRAGOSO",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -18710,7 +18710,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "TAYLOR LOPES RIBEIRO",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -18774,7 +18774,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA JULIA CAETANO DA SILVA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -18790,7 +18790,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANTONELLA VALENTINA BORGES",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -18806,7 +18806,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI LUCCA DOS SANTOS GARUFFI",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -18822,7 +18822,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMILY VITORIA DA SILVA SANTOS",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -18854,7 +18854,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO GABRIEL DA SILVA OTACILIO",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -18870,7 +18870,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GABRIEL PRADO CINTRA DE ARRUDA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -18886,7 +18886,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISIS CAMARGO VICTURIANO",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -18934,7 +18934,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA ALICE MELO FIRMINO DA SILVA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -18950,7 +18950,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA EDUARDA PEREIRA SOUZA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -18982,7 +18982,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PYETRA SOPHIA VANDEIRA SALES DA SILVA",
     "escola": "Mário Antônio Bonotti, Pe.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -19046,7 +19046,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA LIVIA DA COSTA SILVA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -19062,7 +19062,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR PIETRO SANTOS RIBEIRO",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -19078,7 +19078,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CAIO EDUARDO DE LOURDES SOUZA ALVES",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -19094,7 +19094,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CECILIA DOS SANTOS SALVADOR",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -19222,7 +19222,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA LOIZY DOS SANTOS SOUZA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -19414,7 +19414,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI MIGUEL SANTOS BRAZ",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -19430,7 +19430,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMILLY FERNANDA DOS SANTOS",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -19478,7 +19478,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOÃO GABRIEL SILVA OLIVEIRA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -19542,7 +19542,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LARISSA MANUELLY FERNANDES DA SILVA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -19590,7 +19590,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PIETRO APARECIDO DOS SANTOS VALERIO",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -19622,7 +19622,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YAN PIETTRO DE SOUZA FERREIRA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -19638,7 +19638,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOAH LOUIZY NUNES ANTUNES BUENO REIS",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -19670,7 +19670,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANNELISE FERREIRA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -19718,7 +19718,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BARBARA VALENTINA RAMOS DOS SANTOS",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -19734,7 +19734,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BEATRIZ OLIVEIRA FERREIRA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -19750,7 +19750,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BOAZ SALGADO RIBEIRO",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -19782,7 +19782,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLE DE PAULA MATHIAS ALVES",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -19798,7 +19798,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GAEL BARBOSA FREITAS FARIA DE SOUZA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -19846,7 +19846,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA GABRIELLY DA SILVA RIBEIRO",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -19862,7 +19862,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MATHEUS RODRIGUES PAULINO",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -19878,7 +19878,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MORGANA VITORIA SANTOS DE ALMEIDA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -19894,7 +19894,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO HENRIQUE ALVES DA SILVA",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -19910,7 +19910,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO GABRIEL GONCALVES",
     "escola": "Mário de Assis César, Prof.",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -19926,7 +19926,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CAMILLY GABRIELLY DOS SANTOS",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 55,
@@ -19942,7 +19942,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELENA MOREIRA MARTINS DE ARAUJO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -19958,7 +19958,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOISA HELENA SILVA DE LIMA",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -19990,7 +19990,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS GONCALVES DE OLIVEIRA CHINAQUI",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -20006,7 +20006,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS PEREIRA CURSINO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -20022,7 +20022,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAITE FERREIRA TENORIO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -20070,7 +20070,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIGUEL DE SOUZA LEAL",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 60,
@@ -20086,7 +20086,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MURILO SANTOS DE OLIVEIRA",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -20118,7 +20118,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YURI RIQUELME PAIVA CARDOSO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -20134,7 +20134,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAHARA GOBBO ESPOSITO DESCOTTE RIBAS",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -20150,7 +20150,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CARLOS EDUARDO LOPES LOURENÇO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 56,
@@ -20166,7 +20166,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOÁ VITÓRIA MOURA MONTEIRO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -20214,7 +20214,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISABELLY VICTORIA SILVA BERNARDO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -20230,7 +20230,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KAUA SANTOS NASCIMENTO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -20342,7 +20342,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "THAINA DOS SANTOS MARINHO",
     "escola": "Moacyr de Almeida",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -20454,7 +20454,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI DE ANDRADE FERREIRA",
     "escola": "Odete Correa Madureira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 10,
@@ -21078,7 +21078,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMILY VITORIA CORREIA MOREIRA",
     "escola": "Odete Correa Madureira",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -21126,7 +21126,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALYAN LEVI MOURAO DOS SANTOS",
     "escola": "Orlando Pires, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -21142,7 +21142,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANDRESSA KAUANNY DOS SANTOS",
     "escola": "Orlando Pires, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -21174,7 +21174,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOA EMANUELE FERREIRA PORFIRIO",
     "escola": "Orlando Pires, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -21238,7 +21238,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LAVINIA SOFIA DE PAULA RIBEIRO",
     "escola": "Orlando Pires, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -21286,7 +21286,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA VALENTINA ARLINDO DE CARVALHO",
     "escola": "Orlando Pires, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -21318,7 +21318,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA VITORIA SANT ANA FARIAS",
     "escola": "Orlando Pires, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -21350,7 +21350,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NICOLAS HENRY JORGE RODRIGUES",
     "escola": "Orlando Pires, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -21366,7 +21366,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NICOLY MILENA JORGE RODRIGUES",
     "escola": "Orlando Pires, Prof.",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 34,
@@ -21414,7 +21414,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANTONIO GABRIEL DE OLIVEIRA NUNES",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 32,
@@ -21446,7 +21446,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BRYAN MIGUEL FREITAS DE ALMEIDA",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -21462,7 +21462,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI WILLIAM FERREIRA DOS SANTOS",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -21494,7 +21494,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELLOA MONTEIRO ANDRADE",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -21606,7 +21606,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOSE ARMANDO HONORIO CEZAR SIMOES",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -21622,7 +21622,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JULIANA LEMES SANTOS",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -21654,7 +21654,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LORENZO DA SILVA MOREIRA BORGES",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -21686,7 +21686,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA EDUARDA VICENTE DE ANDRADE",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -21718,7 +21718,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAYLA LOURENCO RAMOS DA SILVA",
     "escola": "Padre Zezinho",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 20,
@@ -21814,7 +21814,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR MIGUEL COSTA FERREIRA",
     "escola": "Padre Zezinho",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -21862,7 +21862,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI DOS SANTOS BASTOS",
     "escola": "Padre Zezinho",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 36,
@@ -21926,7 +21926,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO MIGUEL CAVALCANTI ROCHA",
     "escola": "Padre Zezinho",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -22022,7 +22022,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUARA CRISTINA PEREIRA",
     "escola": "Padre Zezinho",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -22038,7 +22038,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCCA DANIEL CARDOSO DOS SANTOS",
     "escola": "Padre Zezinho",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -22214,7 +22214,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOAH DO COUTO TEIXEIRA",
     "escola": "Paulo Freire, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -22262,7 +22262,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MELINA MARIA DE ABREU SOUZA",
     "escola": "Paulo Freire, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -22294,7 +22294,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VALENTINA CARVALHO BAHIA",
     "escola": "Paulo Freire, Prof.",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 37,
@@ -22326,7 +22326,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICIA VITORIA DALLA VALE DOS SANTOS",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -22358,7 +22358,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR FELIPE FERREIRA GOMES MIGUEL",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -22454,7 +22454,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISAQUE DE SOUZA LIMA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -22470,7 +22470,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOSE FELIPE PEREIRA DE OLIVEIRA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -22662,7 +22662,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "FERNANDA REIS ALMEIDA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -22758,7 +22758,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS MIGUEL FERREIRA GOMES",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -22870,7 +22870,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ZACK RUTTER PINA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -22886,7 +22886,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOISA EMANUELY DA SILVA GONÇALVES",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -22918,7 +22918,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KAYLON MARQUES FERREIRA AMARAL",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -22934,7 +22934,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE FERNANDES GUIMARAES DE OLIVEIRA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -22982,7 +22982,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR CESAR DA SILVA RAELE",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -22998,7 +22998,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI RAMOS MENDES GONÇALVES",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -23014,7 +23014,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELOA URBANO QUEIROZ",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -23078,7 +23078,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISABELLA CAROLINE VARGAS MOREIRA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -23110,7 +23110,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KAUE GABRIEL SANTANA DA SILVA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -23254,7 +23254,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLE ALVES PEREIRA DE LIMA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -23270,7 +23270,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "FELIPE GABRIEL SANTOS DE AQUINO",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -23286,7 +23286,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GABRIEL THIAGO DA SILVA BRITO",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -23302,7 +23302,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HENZO SABINO DA SILVA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -23334,7 +23334,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISMAEL WERNECK CORDEIRO SANTOS",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 27,
@@ -23382,7 +23382,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MIRELLA DANTAS DE CARVALHO",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 51,
@@ -23430,7 +23430,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LORENZO HENRIQUE BASTOS",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -23462,7 +23462,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS KAUA NOGUEIRA DE SOUZA",
     "escola": "Rachel de Aguiar Loberto, Profª",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -23478,7 +23478,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ADRYAN RAFAEL PEREIRA ALVES",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -23526,7 +23526,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BRAYAN LUCAS DA SILVA SARAIVA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -23606,7 +23606,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOIZE EMANUELLE DE MOURA SANTOS",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -23638,7 +23638,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LIVIA NASCIMENTO DE ALCANTARA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -23654,7 +23654,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARIA RITA DAS CHAGAS",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -23798,7 +23798,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANTHONY EDUARDO DA SILVA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -23862,7 +23862,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GIULLIA ISABELA MATOS LIMA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 68,
@@ -23894,7 +23894,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KELVYN LUCAS FERREIRA DA COSTA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -23910,7 +23910,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KIARA NASCIMENTO DA SILVA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -23942,7 +23942,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELA ALCANTARA CARDOSO",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -24022,7 +24022,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "THIAGO DE SOUZA DOS SANTOS",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 15,
@@ -24038,7 +24038,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JHULLY KETHELLYN FRANCA DOS SANTOS",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 43,
@@ -24118,7 +24118,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EDER AURELIO DE MORAES JUNIOR",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -24134,7 +24134,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMILLY VITORIA RIBEIRO DE MORAIS",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -24182,7 +24182,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MAYKON CLAYTON MOREIRA DA ROSA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -24198,7 +24198,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PAULO ENZO DE LIMA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -24214,7 +24214,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PEDRO HENRIQUE VARAS SOTO DOS SANTOS",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO C",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 49,
@@ -24310,7 +24310,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANNE ELIZA VENANCIO GREGORIO SILVA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -24326,7 +24326,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "AXL MILAD RIBEIRO",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -24342,7 +24342,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BIANCA EMILLY MORAES NUNES",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -24358,7 +24358,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CLARICE DOS SANTOS CARLOTA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 44,
@@ -24422,7 +24422,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOSE MIGUEL MONTEIRO ROSA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -24438,7 +24438,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KAMILLY SOPHIA CARIEL PEREIRA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -24454,7 +24454,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KYARA TAYLA DANTAS DA SILVA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 33,
@@ -24470,7 +24470,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZ MIGUEL BRITO DA SILVA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -24518,7 +24518,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MANUELLA EDUARDA DA COSTA PEREIRA",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -24582,7 +24582,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISABELLY VITORIA GOMES NASCIMENTO",
     "escola": "Regina Célia M. de Souza Lima",
     "turma": "3º ANO D",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 38,
@@ -24678,7 +24678,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GABRIEL BATISTA MOREIRA",
     "escola": "Ruth Azevedo Romeiro, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 39,
@@ -24694,7 +24694,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOÃO MIGUEL MIRANDA TEREZA",
     "escola": "Ruth Azevedo Romeiro, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -24790,7 +24790,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MELISSA ABRAHAO DE CAMARGO",
     "escola": "Ruth Azevedo Romeiro, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -24854,7 +24854,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DANIEL DA SILVA DANTAS",
     "escola": "Ruth Azevedo Romeiro, Profª",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -24934,7 +24934,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "BEATRIZ PEREIRA DE SOUZA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -24950,7 +24950,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "CAIO RAMOS MOREIRA DA SILVA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -24998,7 +24998,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ENZO GOMES GALVAO MOTTA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -25046,7 +25046,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "JOAO GABRIEL DOS SANTOS ALKMIN",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -25078,7 +25078,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "KESIA LARA FAUSTINO LOPES",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -25094,7 +25094,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUCAS DOS SANTOS DA CRUZ",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -25174,7 +25174,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "SOPHIA LOURENÇA PINTO MOREIRA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -25222,7 +25222,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YURI GABRIEL NASCIMENTO DA SILVA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -25254,7 +25254,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VICTORIA LAURA EVARISTO PORFIRIO",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -25302,7 +25302,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALICE NICOLLY NUNES DA SILVA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 42,
@@ -25414,7 +25414,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "GAEL VINICIUS OLIVEIRA DE SOUZA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -25526,7 +25526,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MARCOS HENRIQUE FERREIRA DE OLIVEIRA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 16,
@@ -25558,7 +25558,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "PIETRO RODRIGUES ANTONIO",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -25606,7 +25606,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YASMIN FERNANDA LORENO RIUTO DE OLIVEIRA",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -25638,7 +25638,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "HELOISA DOS SANTOS DIAS",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 35,
@@ -25654,7 +25654,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ELISE DOS SANTOS DIAS",
     "escola": "Serafim Ferreira",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 46,
@@ -26070,7 +26070,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ALEXYA EDUARDA OLIVEIRA PORTUGAL",
     "escola": "Vito Ardito",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -26118,7 +26118,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ARTHUR DOMINGOS DOS SANTOS",
     "escola": "Vito Ardito",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 48,
@@ -26134,7 +26134,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "AYLLA RAPHAELLY CARVALHO PICOLLI MENDES",
     "escola": "Vito Ardito",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -26262,7 +26262,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "LUIZA RODRIGUES GOMES",
     "escola": "Vito Ardito",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 50,
@@ -26358,7 +26358,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RYAN ALMEIDA MENIN DE SIQUEIRA",
     "escola": "Vito Ardito",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 25,
@@ -26374,7 +26374,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "VITORIA APARECIDA CARNEIRO",
     "escola": "Vito Ardito",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 41,
@@ -26390,7 +26390,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "DAVI LUCCA FELIPE MONTEIRO",
     "escola": "Vito Ardito",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -26406,7 +26406,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ANA VITORIA SANTOS MORAES SANTANA",
     "escola": "Vito Ardito",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -26550,7 +26550,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "MICAELA APARECIDA DOS SANTOS TEIXEIRA",
     "escola": "Vito Ardito",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -26566,7 +26566,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "NICOLAS PATRICK DE JESUS LEAL",
     "escola": "Vito Ardito",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -26582,7 +26582,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "RAPHAEL BENJAMIN DA SILVA SALES",
     "escola": "Vito Ardito",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,
@@ -26678,7 +26678,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "YURI APARECIDO DIAS BATISTA DE SOUZA",
     "escola": "Vito Ardito",
     "turma": "3º ANO B",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 30,
@@ -26774,7 +26774,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "EMANUELLE RODRIGUES LOPES",
     "escola": "Yvone Ap. Arantes Corrêa, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 47,
@@ -26790,7 +26790,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "ISABELLE MARQUES DA SILVA",
     "escola": "Yvone Ap. Arantes Corrêa, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 40,
@@ -26854,7 +26854,7 @@ export const THIRD_YEAR_STUDENTS: ThirdYearStudent[] = [
     "name": "REBECA RIBEIRO BASTOS",
     "escola": "Yvone Ap. Arantes Corrêa, Profª",
     "turma": "3º ANO A",
-    "s1": "LI",
+    "s1": "LF",
     "s1Details": {
       "modo": "Leu",
       "palavras": 45,

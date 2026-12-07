@@ -14,7 +14,7 @@ import {
   AlertTriangle, Search, Filter, Calendar, Layers, Activity, Lightbulb, FileText, Download, TrendingUp,
   ArrowUpDown, Sparkles, Check, ChevronLeft, ChevronRight, Award, UserCheck, BookOpen, SlidersHorizontal, Database,
   TrendingDown, ArrowUpRight, ArrowDownRight, ShieldAlert, Target, Zap, ChevronUp, ChevronDown,
-  GraduationCap, X, RefreshCw, MapPinned
+  GraduationCap, X, RefreshCw, MapPinned, LogOut
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { 
@@ -88,17 +88,21 @@ const LevelPillSelector = ({
   title?: string;
 }) => {
   const style = getLevelPillStyle(value);
+  // Sem dado ("") ou valor fora da lista: exibe a opção própria em vez de cair na primeira opção.
+  const currentValue = value ?? "";
+  const selectOptions = options.includes(currentValue) ? options : [currentValue, ...options];
   return (
-    <div className="inline-flex items-center justify-center relative group" title={title || style.fullName}>
+    <div className="inline-flex items-center justify-center relative group" title={title || (currentValue === "" ? "Sem resultado registrado" : style.fullName)}>
       <select
-        value={value}
+        value={currentValue}
+        aria-label={title || "Nível"}
         onChange={(e) => onChange(e.target.value)}
         className={`appearance-none cursor-pointer rounded-full px-2.5 py-1 text-[11px] font-bold text-center tracking-tight transition-all duration-150 outline-none focus:ring-2 focus:ring-blue-400/40 shadow-xs hover:brightness-95 pr-4 select-none whitespace-nowrap ${style.className}`}
         style={{ textAlignLast: 'center' }}
       >
-        {options.map((opt) => (
-          <option key={opt} value={opt} className="bg-white text-slate-800 font-bold py-1">
-            {opt === "NÃO AVALIADO" ? "Não Avaliado" : opt}
+        {selectOptions.map((opt) => (
+          <option key={opt || "sem-dado"} value={opt} className="bg-white text-slate-800 font-bold py-1">
+            {opt === "" ? "—" : opt === "NÃO AVALIADO" ? "Não Avaliado" : opt}
           </option>
         ))}
       </select>
@@ -1577,8 +1581,8 @@ function SecondYearDashboard() {
       const iflSimulado = sim ? sim.iflS1Geral : iflEntrada;
       const delta = sim ? sim.deltaGeral : 0;
       const deltaFormatted = sim ? sim.deltaGeralFormatted : '+0.00';
-      const fluenteSimulado = sim ? sim.leitoresFluentesGeralPerc : s.fluente;
-      const inicianteSimulado = sim ? sim.leitoresIniciantesGeralPerc : s.iniciante;
+      const fluenteSimulado = sim ? sim.fluenteGeralPerc : s.fluente;
+      const inicianteSimulado = sim ? sim.inicianteGeralPerc : s.iniciante;
       const leitoresSimulado = sim ? sim.leitoresGeralPerc : (s.fluente + s.iniciante);
       const avaliadosSimulado = sim ? sim.totalAvaliados : s.avaliados;
       const matriculadosSimulado = sim ? sim.totalMatriculados : s.previstos;
@@ -3189,10 +3193,6 @@ function SecondYearDashboard() {
                   <p className="text-slate-400 font-black text-xs uppercase tracking-widest mb-2">IFL Geral da Rede</p>
                   <div className="flex items-end gap-3">
                     <span className="text-5xl font-black text-slate-800">{municipalStats.ifl}</span>
-                    <div className="flex items-center gap-1 text-green-600 font-black text-lg mb-1">
-                       <TrendingUp className="w-5 h-5" />
-                       <span>↑ 0.4</span>
-                    </div>
                   </div>
                   <p className="text-slate-500 font-bold text-xs mt-4 italic">Meta Ciclo 2026: 7.5</p>
                </div>
@@ -3204,7 +3204,7 @@ function SecondYearDashboard() {
                   <div>
                      <h3 className="text-slate-800 font-black text-lg uppercase">Indicador de Avanço Estratégico</h3>
                      <p className="text-slate-500 font-bold text-sm leading-relaxed">
-                        A rede municipal de Pindamonhangaba apresentou um avanço de 6.2% no índice de fluência nos primeiros simulados de 2026.
+                        Compare, aluno a aluno, o nível da Entrada (CAEd) com o do 1º Simulado no Mapa de Evolução abaixo.
                      </p>
                   </div>
                </div>
@@ -5657,6 +5657,14 @@ export default function App() {
               <span className={`text-[9px] font-bold uppercase ${gradeView === grade.id ? 'text-slate-500' : 'text-slate-400'}`}>{grade.detail}</span>
             </button>
           ))}
+          <a
+            href="/__logout"
+            className="ml-auto flex items-center gap-2 whitespace-nowrap rounded-lg bg-slate-800 px-3 py-2 text-sm font-bold text-white transition hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
+            title="Encerrar a sessão neste navegador"
+          >
+            <LogOut className="h-4 w-4" aria-hidden="true" />
+            Sair
+          </a>
         </div>
       </div>
       {gradeView === '1ano' ? <FirstYearDashboard /> : gradeView === '3ano' ? <ThirdYearDashboard /> : <SecondYearDashboard />}
