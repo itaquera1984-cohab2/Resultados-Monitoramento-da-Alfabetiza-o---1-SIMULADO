@@ -59,6 +59,15 @@ for (const fields of [{ usuario: 'maria.teste', senha: senha + '!' }, { usuario:
 
 // Envio de outra origem é recusado.
 assert.equal((await login({ usuario: 'maria.teste', senha }, { origin: 'https://site-malicioso.example' })).status, 403);
+assert.equal((await login({ usuario: 'maria.teste', senha }, { origin: 'null' })).status, 403);
+// A página de login não pode usar "no-referrer": o navegador mandaria `Origin: null` e o login falharia.
+assert.equal((await get('/', html)).headers.get('referrer-policy'), 'same-origin');
+// Atrás de proxy, a origem pública vem do cabeçalho Host.
+assert.equal((await handleRequest(new Request('http://interno.local/__login', {
+  method: 'POST',
+  headers: { 'content-type': 'application/x-www-form-urlencoded', origin: ORIGIN, host: new URL(ORIGIN).host },
+  body: new URLSearchParams({ usuario: 'maria.teste', senha, next: '/' }).toString(),
+}), env)).status, 303);
 
 // Login certo (usuário sem diferenciar maiúsculas) → cookie seguro e volta para a página pedida.
 r = await login({ usuario: ' MARIA.teste ', senha, next: '/turmas?ano=2' });

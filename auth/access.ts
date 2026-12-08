@@ -173,7 +173,9 @@ const PAGE_HEADERS = {
   'Cache-Control': 'no-store',
   'X-Frame-Options': 'DENY',
   'X-Content-Type-Options': 'nosniff',
-  'Referrer-Policy': 'no-referrer',
+  // "same-origin" (e não "no-referrer"): com no-referrer o navegador envia `Origin: null` no POST do
+  // formulário de login, e a checagem de origem recusaria o próprio site.
+  'Referrer-Policy': 'same-origin',
 };
 
 // Sinal da Vercel para seguir com a requisição (equivale a `next()` de @vercel/functions).
@@ -270,7 +272,9 @@ export async function handleRequest(request: Request, env: Record<string, string
   if (url.pathname === LOGIN_PATH) {
     if (request.method !== 'POST') return loginPage(200, safeNextPath(url.searchParams.get('next')));
     const origin = request.headers.get('origin');
-    if (origin && origin !== url.origin) return new Response('Origem não permitida.', { status: 403 });
+    const host = request.headers.get('x-forwarded-host') ?? request.headers.get('host');
+    const allowedOrigins = new Set([url.origin, ...(host ? [`https://${host}`] : [])]);
+    if (origin && !allowedOrigins.has(origin)) return new Response('Origem não permitida.', { status: 403 });
     let form: FormData;
     try {
       form = await request.formData();
